@@ -6,6 +6,8 @@ import network
 import ujson
 from umqtt.simple import MQTTClient
 
+import utils.transport
+import utils.session
 # WiFi credentials
 WIFI_SSID = 'RCA'
 WIFI_PASS = '@RcaNyabihu2023'

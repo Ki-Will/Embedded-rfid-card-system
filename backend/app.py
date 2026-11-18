@@ -6,6 +6,8 @@ import json
 import os
 import psycopg2
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 CORS(app)
 socketio = SocketIO(app, cors_allowed_origins="*")
